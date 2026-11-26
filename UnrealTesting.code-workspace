@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "UnrealTesting",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/home/cprohoda/UE5"
+		}
+	],
+	"settings": {
+		"js/ts.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/home/cprohoda/UE5/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/home/cprohoda/UE5/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64",
+			"DOTNET_HOST_PATH": "/home/cprohoda/UE5/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "UnrealTesting Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Test",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Test",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Test",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Shipping",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Shipping",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"Linux",
+					"Shipping",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Test",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Test",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Test",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Shipping",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Shipping",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTesting LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTesting LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTesting",
+					"LinuxArm64",
+					"Shipping",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTestingEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"Debug",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTestingEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"DebugGame",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"UnrealTestingEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			},
+			{
+				"label": "UnrealTestingEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"UnrealTestingEditor",
+					"Linux",
+					"Development",
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/cprohoda/UE5"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch UnrealTesting (Debug)",
+				"request": "launch",
+				"program": "/home/cprohoda/Documents/Unreal Projects/UnrealTesting/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "UnrealTesting Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTesting (DebugGame)",
+				"request": "launch",
+				"program": "/home/cprohoda/Documents/Unreal Projects/UnrealTesting/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "UnrealTesting Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTesting (Development)",
+				"request": "launch",
+				"program": "/home/cprohoda/Documents/Unreal Projects/UnrealTesting/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "UnrealTesting Linux Development Build",
+				"args": [
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTesting (Test)",
+				"request": "launch",
+				"program": "/home/cprohoda/Documents/Unreal Projects/UnrealTesting/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "UnrealTesting Linux Test Build",
+				"args": [
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTesting (Shipping)",
+				"request": "launch",
+				"program": "/home/cprohoda/Documents/Unreal Projects/UnrealTesting/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "UnrealTesting Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTestingEditor (Debug)",
+				"request": "launch",
+				"program": "/home/cprohoda/UE5/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "UnrealTestingEditor Linux Debug Build",
+				"args": [
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject"
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTestingEditor (DebugGame)",
+				"request": "launch",
+				"program": "/home/cprohoda/UE5/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "UnrealTestingEditor Linux DebugGame Build",
+				"args": [
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject"
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch UnrealTestingEditor (Development)",
+				"request": "launch",
+				"program": "/home/cprohoda/UE5/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "UnrealTestingEditor Linux Development Build",
+				"args": [
+					"/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject"
+				],
+				"cwd": "/home/cprohoda/UE5",
+				"type": "cppdbg",
+				"visualizerFile": "/home/cprohoda/UE5/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/home/cprohoda/UE5/Engine/Build/BatchFiles/RunUBT.sh",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/cprohoda/Documents/Unreal Projects/UnrealTesting/UnrealTesting.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/home/cprohoda/UE5/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/home/cprohoda/UE5/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64",
+					"DOTNET_HOST_PATH": "/home/cprohoda/UE5/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/home/cprohoda/UE5"
+			}
+		]
+	}
+}
