@@ -1,0 +1,53 @@
+# Testing project for various unreal skills
+
+First task: translate this pseudo-Bevy to Unreal (ideally blueprints)
+```
+enum Character {
+    A,
+    B,
+    C,
+}
+
+impl Character {
+    fn left_click(&self) -> Ability {
+        match self {
+            Character::A => Ability::Run,
+            Character::B => Ability::Run,
+            Character::C => Ability::Dash,
+        }
+    }
+
+    fn right_click(&self) -> Ability {
+        match self {
+            Character::A => Ability::Jump,
+            Character::B => Ability::Glide,
+            Character::C => Ability::Glide,
+        }
+    }
+}
+
+enum Ability {
+    Run,
+    Dash,
+    Jump,
+    Glide,
+}
+
+enum Action {
+    LeftClick,
+    RightClick,
+}
+
+struct Unit {
+    character: Character,
+}
+
+impl Unit {
+    fn trigger_ability(&self, action: Action) -> Ability {
+        match action {
+            Action::LeftClick => self.character.right_click(),
+            Action::RightClick => self.character.left_click(),
+        }
+    }
+}
+```
